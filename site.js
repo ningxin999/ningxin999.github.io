@@ -33,39 +33,24 @@ if(cv.getAttribute('href').startsWith('data:')){
   const bytes=Uint8Array.from(atob(cv.getAttribute('href').split(',')[1]),c=>c.charCodeAt(0));
   cv.href=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
 }
-function language(cn) {
-  root.lang=cn?'zh-CN':'en';
-  document.title=cn?'杨宁欣 | 岩土工程':'Ningxin Yang | Geotechnical Engineering';
-  toggle.setAttribute('aria-label',cn?'菜单':'Menu');
-  document.querySelectorAll('.fellow').forEach(el=>{
-    el.title=cn?'英国皇家工程院院士':'Fellow of the Royal Academy of Engineering';
-    el.setAttribute('aria-label',el.dataset.name+' · '+el.title);
-  });
-  $('.mark').setAttribute('aria-label',cn?'杨宁欣':'Ningxin Yang');
-  $('.filters').setAttribute('aria-label',cn?'按成果类型筛选':'Publication categories');
-  $('.campus').title=cn?'查看帝国理工学院岩土工程博士生名录':'View Imperial’s Geotechnics research student directory';
-  document.querySelectorAll('.sketch,.formula').forEach(el=>el.setAttribute('aria-label',cn?el.dataset.zh:el.dataset.en));
-  document.querySelectorAll('.photo').forEach(el=>el.querySelector('img').alt=el.querySelector(cn?'.caption [lang="zh-CN"]':'.caption [lang="en"]').textContent);
-  $('#album').setAttribute('aria-label',cn?'慕尼黑访学照片':'Munich research visit');
-  nav.setAttribute('aria-label',cn?'导航':'Sections');
-  $('#close').setAttribute('aria-label',cn?'关闭':'Close');
-
-  track();
-}
-language(zh());
-$('#lang').onclick=()=>{
+// Preserve the current section and publication filter when changing language.
+const langLink=$('#lang');
+langLink.addEventListener('click', e=>{
+  if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button!==0) return;
   const current=nav.querySelector('[aria-current]') || links[0];
   const anchor=[...document.querySelectorAll('main>section,.papers article:not([hidden]),.lines>div,.entry,.areas article')].filter(el=>el.getBoundingClientRect().top<=135).at(-1)||$(current.hash);
-  const before=anchor.getBoundingClientRect().top;
-  language(!zh());
-  const address = new URL(location.href);
-  if (address.searchParams.has('lang')) {
-    address.searchParams.set('lang', zh() ? 'zh' : 'en');
-    history.replaceState(history.state, '', address);
-  }
-  window.scrollBy({top:anchor.getBoundingClientRect().top-before,behavior:'instant'});
-  try{localStorage.setItem('ny-language',root.lang)}catch{}
-};
+  const all=[...document.querySelectorAll('main>section,.papers article,.lines>div,.entry,.areas article')];
+  const url=new URL(langLink.href);
+  url.hash=current.hash==='#about'?'':current.hash;
+  try{
+    sessionStorage.setItem('ny-switch',JSON.stringify({
+      to:url.href, at:Date.now(), index:all.indexOf(anchor), y:anchor.getBoundingClientRect().top,
+      category:$('.filters [aria-pressed=true]').dataset.filter
+    }));
+  }catch{}
+  e.preventDefault();
+  location.assign(url.href);
+});
 const dialog=$('dialog');
 const pre=$('pre');
 const statusLine=$('#status');
@@ -113,6 +98,21 @@ filters.forEach(button=>button.onclick=()=>{
   if(shouldReturn) $('#publications').scrollIntoView({behavior:'instant'});
 });
 selectGroup('all');
+try{
+  const state=JSON.parse(sessionStorage.getItem('ny-switch'));
+  sessionStorage.removeItem('ny-switch');
+  if(state && state.to===location.href && Date.now()-state.at < 30000) {
+    if(filters.some(btn=>btn.dataset.filter===state.category)) selectGroup(state.category);
+    const anchor=document.querySelectorAll('main>section,.papers article,.lines>div,.entry,.areas article')[state.index];
+    if(anchor) window.addEventListener('load',async ()=>{
+      await document.fonts.ready;
+      requestAnimationFrame(()=>{
+        window.scrollBy({top:anchor.getBoundingClientRect().top-state.y,behavior:'instant'});
+        track();
+      });
+    },{once:true});
+  }
+}catch{}
 const photos=[...document.querySelectorAll('.photo')];
 const album=$('#album');
 const big=album.querySelector('img');
@@ -121,7 +121,7 @@ function photo(n){
   which=(n+photos.length)%photos.length;
   const small=photos[which].querySelector('img');
   big.src=small.src;
-  big.alt=photos[which].querySelector(zh()?'.caption [lang="zh-CN"]':'.caption [lang="en"]')?.textContent||small.alt;
+  big.alt=photos[which].querySelector('.caption')?.textContent||small.alt;
   $('#album [role="status"]').textContent=(which+1)+' / '+photos.length;
   $('#exit').setAttribute('aria-label',zh()?'关闭':'Close');
 }
