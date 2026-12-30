@@ -93,6 +93,7 @@ def render(lang, path):
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
 <meta name="author" content="{name}">
+<meta name="msvalidate.01" content="C27DF3E61F11E8927250C8F88589A55F" />
 <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{SITE}">
