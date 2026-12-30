@@ -6,6 +6,7 @@ import re
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://ningxin999.github.io/"
+SITE_NAME = "Ningxin Yang"
 PAGES = {"en": "", "zh-CN": "zh/"}
 TEMPLATE = (ROOT / "tools/profile.html.in").read_text(encoding="utf-8")
 PROFILES = [
@@ -50,7 +51,14 @@ def render(lang, path):
     page = {
         "@context": "https://schema.org", "@type": "ProfilePage", "@id": url + "#profile",
         "url": url, "name": title, "inLanguage": lang, "description": description, "mainEntity": person,
+        "isPartOf": {"@id": SITE + "#website"},
     }
+    website = {
+        "@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "#website",
+        "url": SITE, "name": SITE_NAME, "alternateName": ["杨宁欣", "Ningxin Yang (杨宁欣)"],
+        "publisher": {"@id": SITE + "#person"},
+    }
+    markup = page if cn else [page, website]
     # A real link works for crawlers and for readers without JavaScript.
     body = TEMPLATE.replace("@OTHER@", "../" if cn else "zh/").replace("@OTHER_LANG@", other)
     body = body.replace("@SWITCH@", "English" if cn else "中文")
@@ -103,11 +111,12 @@ def render(lang, path):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(description)}">
 <meta property="og:type" content="profile">
+<meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="{'zh_CN' if cn else 'en_GB'}">
 <meta property="og:locale:alternate" content="{'en_GB' if cn else 'zh_CN'}">
 <script type="application/ld+json">
-{json.dumps(page, ensure_ascii=False, indent=2)}
+{json.dumps(markup, ensure_ascii=False, indent=2)}
 </script>
 {old_link}
 <link rel="stylesheet" href="{prefix}styles.css">
