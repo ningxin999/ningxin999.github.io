@@ -29,7 +29,7 @@ def render(lang, path):
     url = SITE + path
     name, alternate = ("杨宁欣", "Ningxin Yang") if cn else ("Ningxin Yang", "杨宁欣")
     title = ("杨宁欣（Ningxin Yang）| 帝国理工学院 · 岩土工程" if cn else
-             "Ningxin Yang | Geotechnical Engineering, Imperial College London")
+             "Ningxin Yang (杨宁欣) | Geotechnical Engineering, Imperial College London")
     description = (
         "杨宁欣（Ningxin Yang）是英国帝国理工学院岩土工程方向博士研究生，研究计算岩土力学、序贯模型更新、不确定性量化与科学机器学习，应用涵盖城市隧道、深基坑和海上基础。个人主页收录论文、学术报告和访学经历。"
         if cn else
