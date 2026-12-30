@@ -1,0 +1,360 @@
+[
+  {
+    "title": "Multi-source data integration for soil parameter uncertainty quantification",
+    "doi": "10.1680/jgeot.25.00652",
+    "year": 2026,
+    "authors": [
+      "Ningxin Yang",
+      "Truong Le",
+      "Lidija Zdravkovic",
+      "David Potts"
+    ],
+    "journal": "Géotechnique",
+    "volume": "76",
+    "number": "11",
+    "pages": "1268-1281",
+    "code": "Geotechnique",
+    "kind": "journal"
+  },
+  {
+    "title": "Multi-output spatio-temporal surrogate modelling for two geotechnical benchmark problems",
+    "doi": "10.1007/s11440-026-03090-7",
+    "year": 2026,
+    "authors": [
+      "Ningxin Yang",
+      "Truong Le",
+      "Matthew Dawood"
+    ],
+    "journal": "Acta Geotechnica",
+    "volume": "21",
+    "number": "10",
+    "pages": "7623-7642",
+    "code": "fullfield_spatiotemporal",
+    "kind": "journal"
+  },
+  {
+    "title": "Sequential calibration of soil parameters using a two-step surrogate for high-dimensional geotechnical outputs",
+    "doi": "10.1016/j.compgeo.2025.107688",
+    "year": 2026,
+    "authors": [
+      "Ningxin Yang",
+      "Truong Le",
+      "Lidija Zdravković",
+      "David Potts",
+      "Randolf Altmeyer"
+    ],
+    "journal": "Computers and Geotechnics",
+    "volume": "190",
+    "number": "",
+    "pages": "107688",
+    "code": "CG-ROM",
+    "kind": "journal",
+    "online": 2025
+  },
+  {
+    "title": "Numerical investigation on the pullout capacity of suction caissons in silty sand-over-clay deposit",
+    "doi": "10.1139/cgj-2023-0555",
+    "year": 2025,
+    "authors": [
+      "Ningxin Yang",
+      "Mi Zhou",
+      "Yinghui Tian",
+      "Xihong Zhang"
+    ],
+    "journal": "Canadian Geotechnical Journal",
+    "volume": "62",
+    "number": "",
+    "pages": "1-16",
+    "code": "",
+    "kind": "journal",
+    "online": 2024
+  },
+  {
+    "title": "Bearing Capacities of Buried Bucket Foundations in Marine Tidal Flat Subjected to Combined Loading",
+    "doi": "10.1061/(ASCE)GM.1943-5622.0002445",
+    "year": 2022,
+    "authors": [
+      "Ningxin Yang",
+      "Mi Zhou",
+      "Xihong Zhang",
+      "Yinghui Tian"
+    ],
+    "journal": "International Journal of Geomechanics",
+    "volume": "22",
+    "number": "8",
+    "pages": "04022110",
+    "code": "",
+    "kind": "journal"
+  },
+  {
+    "title": "Evaluation of capacities of bucket foundations in soft-stiff-soft clays under combined loading",
+    "doi": "10.1016/j.apor.2021.102843",
+    "year": 2021,
+    "authors": [
+      "Ningxin Yang",
+      "Mi Zhou",
+      "Yinghui Tian",
+      "Xihong Zhang"
+    ],
+    "journal": "Applied Ocean Research",
+    "volume": "115",
+    "number": "",
+    "pages": "102843",
+    "code": "",
+    "kind": "journal"
+  },
+  {
+    "title": "Inclined Pullout Capacity of Suction Anchors in Clay over Silty Sand",
+    "doi": "10.1061/jggefk.gteng-11074",
+    "year": 2023,
+    "authors": [
+      "Mi Zhou",
+      "Ningxin Yang",
+      "Yinghui Tian",
+      "Xihong Zhang"
+    ],
+    "journal": "Journal of Geotechnical and Geoenvironmental Engineering",
+    "volume": "149",
+    "number": "6",
+    "pages": "04023030",
+    "code": "",
+    "kind": "journal"
+  },
+  {
+    "title": "The response of large-diameter monopile of OWTs under adjacent Spudcan penetration in non-homogeneous clay over sand",
+    "doi": "10.1016/j.oceaneng.2025.122522",
+    "year": 2025,
+    "authors": [
+      "Xi Peng",
+      "Mi Zhou",
+      "Xiangfeng Guo",
+      "Xihong Zhang",
+      "Ningxin Yang"
+    ],
+    "journal": "Ocean Engineering",
+    "volume": "341",
+    "number": "",
+    "pages": "122522",
+    "code": "",
+    "kind": "journal"
+  },
+  {
+    "title": "Field Tests′ Study of Deviation Correction of Building near Excavation",
+    "doi": "10.1155/2021/6287388",
+    "year": 2021,
+    "authors": [
+      "Xi Peng",
+      "Ningxin Yang",
+      "Mi Zhou"
+    ],
+    "journal": "Advances in Civil Engineering",
+    "volume": "2021",
+    "number": "1",
+    "pages": "6287388",
+    "code": "",
+    "kind": "journal"
+  },
+  {
+    "title": "Optimized Design for Large Geotextile Mats over Soft Soil",
+    "doi": "10.1155/2021/4084961",
+    "year": 2021,
+    "authors": [
+      "Zhihuai Huang",
+      "Shuaidong Yang",
+      "Ningxin Yang",
+      "Mi Zhou",
+      "Ang Li"
+    ],
+    "journal": "Advances in Civil Engineering",
+    "volume": "2021",
+    "number": "1",
+    "pages": "4084961",
+    "code": "",
+    "kind": "journal"
+  },
+  {
+    "title": "Behavior of Shared Suction Anchors in Clay Overlying Silty Sand Soils Considering the Souring Effect",
+    "doi": "10.3390/jmse13122394",
+    "year": 2025,
+    "authors": [
+      "Jinyi Wang",
+      "Kai Liang",
+      "Mi Zhou",
+      "Ningxin Yang"
+    ],
+    "journal": "Journal of Marine Science and Engineering",
+    "volume": "13",
+    "number": "12",
+    "pages": "2394",
+    "code": "",
+    "kind": "journal"
+  },
+  {
+    "title": "Numerical investigation of bearing capacity and failure mechanisms of plate anchors in normally consolidated clay overlying silty sand",
+    "doi": "10.1016/j.marstruc.2026.104254",
+    "year": 2027,
+    "authors": [
+      "Qijian Ouyang",
+      "Xiangfeng Guo",
+      "Mi Zhou",
+      "Xihong Zhang",
+      "Ningxin Yang"
+    ],
+    "journal": "Marine Structures",
+    "volume": "112",
+    "number": "",
+    "pages": "104254",
+    "code": "",
+    "kind": "journal",
+    "online": 2026
+  },
+  {
+    "title": "Local scour effects on the bearing characteristics of the hybrid skirted foundation considering combined loads",
+    "doi": "10.1016/j.marstruc.2026.104220",
+    "year": 2027,
+    "authors": [
+      "Haojia Cheng",
+      "Chao Zeng",
+      "Lunyang Zhao",
+      "Mi Zhou",
+      "Fujun Niu",
+      "Ningxin Yang"
+    ],
+    "journal": "Marine Structures",
+    "volume": "112",
+    "number": "",
+    "pages": "104220",
+    "code": "",
+    "kind": "journal",
+    "online": 2026
+  },
+  {
+    "title": "Stability and deformation performance of the first application of large sandbag cofferdam reinforced with double rows of piles: numerical analyses and field tests",
+    "doi": "10.1016/j.compgeo.2026.108475",
+    "year": 2026,
+    "authors": [
+      "Shuyi Li",
+      "Mi Zhou",
+      "Wenbin Tang",
+      "Xiangfeng Guo",
+      "Jinhui Li",
+      "Ningxin Yang"
+    ],
+    "journal": "Computers and Geotechnics",
+    "volume": "200",
+    "number": "",
+    "pages": "108475",
+    "code": "",
+    "kind": "journal"
+  },
+  {
+    "title": "Incorporating Model Error into Bayesian Calibration for a Braced Excavation Problem",
+    "doi": "10.3850/grf-25280825_isgsr-183-p046-cd",
+    "year": 2025,
+    "authors": [
+      "Ningxin Yang",
+      "Truong Le"
+    ],
+    "journal": "Proceedings of the 9th International Symposium for Geotechnical Safety and Risk (ISGSR)",
+    "volume": "",
+    "number": "",
+    "pages": "860-863",
+    "code": "",
+    "kind": "conference",
+    "event": "9th International Symposium for Geotechnical Safety and Risk (ISGSR)",
+    "city": "Oslo",
+    "href": "https://rpsonline.com.sg/proceedings/isgsr2025/pdf/P046.pdf"
+  },
+  {
+    "title": "Bayesian Model Calibration of a Triaxial Specimen Using Surface Displacement and Reaction Force Data",
+    "doi": "10.3850/grf-25280825_isgsr-137-p190-cd",
+    "year": 2025,
+    "authors": [
+      "Matthew Dawood",
+      "Ningxin Yang",
+      "Truong Le"
+    ],
+    "journal": "Proceedings of the 9th International Symposium for Geotechnical Safety and Risk (ISGSR)",
+    "volume": "",
+    "number": "",
+    "pages": "637-640",
+    "code": "",
+    "kind": "conference",
+    "event": "9th International Symposium for Geotechnical Safety and Risk (ISGSR)",
+    "city": "Oslo",
+    "href": "https://rpsonline.com.sg/proceedings/isgsr2025/pdf/P190.pdf"
+  },
+  {
+    "title": "Comparison of Markov Chain Monte Carlo and Sequential Monte Carlo inference techniques for calibrating soil parameters in a braced excavation",
+    "doi": "10.1201/9781003431749-164",
+    "year": 2024,
+    "authors": [
+      "Ningxin Yang",
+      "Truong Le",
+      "L. T. Nguyen"
+    ],
+    "journal": "Geotechnical Engineering Challenges to Meet Current and Emerging Needs of Society",
+    "volume": "",
+    "number": "",
+    "pages": "949-954",
+    "code": "",
+    "kind": "conference",
+    "event": "XVIII European Conference on Soil Mechanics and Geotechnical Engineering (ECSMGE)",
+    "city": "Lisbon",
+    "href": "https://www.issmge.org/uploads/publications/51/126/109_A_comparison_of_markov_chain_monte_carlo_and_sequent.pdf"
+  },
+  {
+    "year": 2026,
+    "kind": "talk",
+    "title": "Multi-source calibration for observational method",
+    "authors": [
+      "Ningxin Yang",
+      "Truong Le",
+      "Lidija Zdravkovic",
+      "David Potts"
+    ],
+    "journal": "ISSMGE TC206 International Interactive Technical Talk",
+    "speaker": "Ningxin Yang",
+    "href": ""
+  },
+  {
+    "year": 2025,
+    "kind": "talk",
+    "title": "The importance of reliable monitoring data in back-analysis: a case study from Tottenham Court Road",
+    "authors": [
+      "Truong Le",
+      "Ying Chen",
+      "Ningxin Yang"
+    ],
+    "journal": "ISSMGE TC206 Real-Time Back Analysis Working Group",
+    "speaker": "Truong Le",
+    "href": "https://www.issmge.org/news/real-time-back-analysis-rtba-working-group-technical-presentations-23-september-2025"
+  },
+  {
+    "kind": "preprint",
+    "year": 2025,
+    "title": "Technical Note: Decoder-Only Neural Metamodel for Strip Footing Spatiotemporal Multi-Field Outputs",
+    "authors": [
+      "Ningxin Yang",
+      "Truong Le"
+    ],
+    "journal": "SSRN 5357292",
+    "doi": "10.2139/ssrn.5357292",
+    "href": "https://ssrn.com/abstract=5357292"
+  },
+  {
+    "kind": "preprint",
+    "year": 2024,
+    "title": "A two-step surrogate method for sequential uncertainty quantification in high-dimensional inverse problems",
+    "authors": [
+      "Ningxin Yang",
+      "Truong Le",
+      "Lidija Zdravković",
+      "David M. Potts"
+    ],
+    "journal": "arXiv:2407.11600",
+    "doi": "10.48550/arXiv.2407.11600",
+    "href": "https://arxiv.org/abs/2407.11600",
+    "code": "CG-ROM"
+  }
+]
